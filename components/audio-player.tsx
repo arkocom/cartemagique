@@ -1,5 +1,11 @@
 // components/audio-player.tsx
-'use client'
+export default function AudioPlayer() {
+  return null;
+}
+
+
+// components/audio-player.tsx
+/*'use client'
 
 import { useEffect, useState } from 'react'
 import { useAppStore } from '@/stores/appStore'
@@ -77,3 +83,4 @@ export default function AudioPlayer() {
     </div>
   )
 }
+*/
