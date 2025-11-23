@@ -1,5 +1,8 @@
+export default function SurpriseModal({}: { isOpen?: boolean; onClose?: () => void }) {
+  return null;
+}
 // components/surprise-modal.tsx
-'use client'
+/*'use client'
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
@@ -93,3 +96,4 @@ export default function SurpriseModal({ isOpen, onClose }: { isOpen: boolean; on
     </motion.div>
   )
 }
+*/
